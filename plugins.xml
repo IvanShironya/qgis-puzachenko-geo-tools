@@ -46,7 +46,7 @@
     <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/multiregression.zip</download_url>
   </pyqgis_plugin>
 
-  <pyqgis_plugin name="Principal Component Analysis" version="2.3">
+  <pyqgis_plugin name="Principal Component Analysis" version="3.1">
     <description>Principal component analysis</description>
     <about>The plugin is designed for dimensionality reduction of raster data using Principal Component Analysis (PCA), with options for orthogonal factor rotation and the calculation of factor loading matrices, communalities, and factor coefficients.</about>
     <qgis_minimum_version>3.40</qgis_minimum_version>
