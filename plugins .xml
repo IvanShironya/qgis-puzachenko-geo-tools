@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<plugins>
+
+  <pyqgis_plugin name="Dichotomous k-means Classification" version="2.0">
+    <description>Multilevel dichotomous k-means classification of multiband rasters, with Euclidean or Mahalanobis distances, optional polygon masks, interactive results and GeoTIFF export.</description>
+    <about>Classify raster pixels by their multiband values using recursive two-class k-means. Choose Euclidean or covariance-adjusted Mahalanobis distance and synthetic, exact or fast initialization. Optionally classify separate polygon-mask regions, explore class maps and histograms, inspect HTML/TXT reports and export classification levels to GeoTIFF. Masked exports include a band containing the original integer mask codes.</about>
+    <qgis_minimum_version>3.40</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>dichotomous_classification.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/dichotomous_classification.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Fourier Transform" version="1.1">
+    <description>Fourier transform on 3D geospatial data</description>
+    <qgis_minimum_version>3.0</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>fourier_transform.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/fourier_transform.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Shapefile To GeoJSON Converter" version="1.2">
+    <description>Shapefile To GeoJSON Converter</description>
+    <qgis_minimum_version>3.28</qgis_minimum_version>
+    <author_name>I.Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>geojson_converter.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/geojson_converter.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Discriminant Analysis" version="2.2">
+    <description>Discriminant analysis</description>
+    <qgis_minimum_version>3.28</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>lda.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/lda.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Multiregression Analysis" version="0.1">
+    <description>Multiregression Analysis of Raster Data</description>
+    <qgis_minimum_version>3.28</qgis_minimum_version>
+    <author_name>Ivan Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>multiregression.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/multiregression.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Principal Component Analysis" version="3.1">
+    <description>Principal component analysis</description>
+    <about>The plugin is designed for dimensionality reduction of raster data using Principal Component Analysis (PCA), with options for orthogonal factor rotation and the calculation of factor loading matrices, communalities, and factor coefficients.</about>
+    <qgis_minimum_version>3.40</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>pca.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/pca.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="LandsatEntropy" version="3.0">
+    <description>GEE-powered plugin for advanced Landsat thermodynamic and entropy analysis</description>
+	  <about>LandsatEntropy is a powerful analytical tool designed for advanced processing of Landsat satellite imagery using the Google Earth Engine (GEE) Python API. The plugin provides a seamless bridge between QGIS and GEE, enabling high-performance cloud computing for thermodynamic variables and entropy analysis.</about>
+    <qgis_minimum_version>3.40</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>q_calc.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/q_calc.zip</download_url>
+  </pyqgis_plugin>
+
+  <pyqgis_plugin name="Calc Tsallis Q (MODIS)" version="0.2">
+    <description>Tsallis entropy tuning q-parameter (MODIS)</description>
+    <qgis_minimum_version>3.0</qgis_minimum_version>
+    <author_name>I. Shironya</author_name>
+    <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
+    <file_name>q_calc_modis.zip</file_name>
+    <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/q_calc_modis.zip</download_url>
+  </pyqgis_plugin>
+
+</plugins>
