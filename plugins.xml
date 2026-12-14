@@ -29,9 +29,10 @@
     <download_url>https://IvanShironya.github.io/qgis-puzachenko-geo-tools/geojson_converter.zip</download_url>
   </pyqgis_plugin>
 
-  <pyqgis_plugin name="Discriminant Analysis" version="2.2">
-    <description>Discriminant analysis</description>
-    <qgis_minimum_version>3.28</qgis_minimum_version>
+  <pyqgis_plugin name="Discriminant Analysis" version="3.0">
+    <description>Linear and canonical discriminant analysis of multiband rasters using point or polygon training data, predictor selection, classification probabilities and GeoTIFF export.</description>
+    <about>Train Fisher linear discriminant functions from integer-labelled features and map predicted groups, posterior probabilities and canonical scores. Choose Enter or stepwise Wilks selection, group priors and an explicit policy for ambiguous training pixels. Review training assessments and export full-grid or intersection results.</about>
+    <qgis_minimum_version>3.40</qgis_minimum_version>
     <author_name>I. Shironya</author_name>
     <homepage>https://github.com/IvanShironya/qgis-puzachenko-geo-tools</homepage>
     <file_name>lda.zip</file_name>
